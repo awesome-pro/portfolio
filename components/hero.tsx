@@ -51,13 +51,6 @@ export default function Hero() {
             className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500"
           />
           resume
-          <span className="grid grid-cols-[0fr] transition-[grid-template-columns] duration-300 ease-out group-hover:grid-cols-[1fr] group-focus-visible:grid-cols-[1fr]">
-            <span className="overflow-hidden">
-              <span className="ml-1.5 inline-block whitespace-nowrap rounded-full border border-border bg-surface px-2 py-0.5 text-[10px] text-ink-muted opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">
-                available
-              </span>
-            </span>
-          </span>
           <AgentUrl url="https://abhinandan.one/resume.pdf" />
         </Link>
       </nav>

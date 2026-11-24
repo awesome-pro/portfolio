@@ -8,6 +8,12 @@ interface Experience {
 
 const EXPERIENCES: Experience[] = [
   {
+    company: "Tearlabs",
+    role: "Founding MTS",
+    location: "SF",
+    period: "Nov 2026 to present",
+  },
+  {
     company: "Browzer",
     role: "Founding Software Engineer",
     location: "SF",
