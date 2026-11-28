@@ -26,13 +26,6 @@ export default function Footer() {
               Mail
               <AgentUrl url="mailto:abhinandan@abhinandan.one" />
             </a>
-            <Link
-              href="/resume"
-              className="hover:text-ink transition-colors"
-            >
-              Resume
-              <AgentUrl url="https://abhinandan.one/resume" />
-            </Link>
             <a
               href="https://github.com/awesome-pro"
               target="_blank"
